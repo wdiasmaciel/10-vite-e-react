@@ -1,4 +1,4 @@
-import type { Tarefa } from "../types/Tarefa.tsx";
+import type { Tarefa } from "../types/Tarefa";
 
 export const tarefasMockadas: Tarefa[] = [
   { id: 1, titulo: 'Estudar React' },
